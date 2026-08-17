@@ -1,0 +1,7 @@
+{
+  "name": "Deba AI Assistant",
+  "description": "Real-time voice-to-voice AI assistant with a sassy, witty persona and futuristic UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
